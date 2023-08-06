@@ -1,0 +1,1 @@
+https://rasa.com/docs/rasa/nlu-training-data/#synonyms
