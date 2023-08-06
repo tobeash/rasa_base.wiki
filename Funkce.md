@@ -10,10 +10,10 @@
 10.	Požádá uživatele, aby přeformuloval otázku, pokud si není jistý odpovědí
 11.	Odpoví na Ryanair slevu
 12.	Pokud uživatel chce zaplatit hotovostí, poskytnout informace o ESN
-13.	poskytnout informace o přátelích (buddies)
-14.	Poskytnout informace o pronájmu automobilů 
-15.	Poskytněte obecné tipy na akce a výlety 
-16.	Poskytněte odkazy na naše weby sociálních médií
-17.	Poskytněte informaci, kde koupit SIM kartu 
+13.	Poskytne informace o přátelích (buddies)
+14.	Poskytne informace o pronájmu automobilů 
+15.	Poskytne obecné tipy na akce a výlety 
+16.	Poskytne odkazy na naše weby sociálních médií
+17.	Poskytne informaci, kde koupit SIM kartu 
 18.	Poskytne informaci o Erasmu ve školách
 
